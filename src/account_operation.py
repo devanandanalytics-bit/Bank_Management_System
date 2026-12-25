@@ -22,7 +22,7 @@ def create_account():
 
     cursor.execute(sql, values)
     db.commit()
-
+    
     print("Account created successfully!")
 
     cursor.close()
@@ -119,7 +119,7 @@ def check_balance():
     )
 
     result = cursor.fetchone()
-    
+
     if result:
         print(f"Account Holder: {result[0]}, Balance: {result[1]}")
     else:
